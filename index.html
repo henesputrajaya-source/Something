@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday, Diah Maretta Putri 🎂</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-cake">🎂</div>
+      <div class="loader-text">Menyiapkan kejutan...</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- PARTICLES -->
+  <canvas id="particles"></canvas>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg-glow glow-1"></div>
+      <div class="hero-bg-glow glow-2"></div>
+      <div class="hero-bg-glow glow-3"></div>
+
+      <div class="badge reveal">✨ Special Day ✨</div>
+
+      <h1 class="hero-title reveal">
+        <span class="line-1">Happy</span>
+        <span class="line-2 italic">Birthday</span>
+      </h1>
+
+      <div class="name-block reveal">
+        <div class="name-deco">——</div>
+        <h2 class="hero-name">Diah Maretta Putri</h2>
+        <div class="name-deco">——</div>
+      </div>
+
+      <p class="hero-sub reveal">Semoga hari yang spesial ini membawa kebahagiaan<br>yang tak terhingga untukmu 🌸</p>
+
+      <button class="cta-btn reveal" id="openWish">Buka Pesan Spesial 💌</button>
+
+      <div class="scroll-hint reveal">scroll ke bawah ↓</div>
+    </section>
+
+    <!-- CANDLES -->
+    <section class="candles-section">
+      <div class="section-label reveal">— tiup lilinnya —</div>
+      <div class="cake-container reveal">
+        <div class="cake">
+          <div class="cake-top">
+            <div class="frosting"></div>
+            <div class="candles-row">
+              <div class="candle" data-index="0"><div class="flame"></div></div>
+              <div class="candle" data-index="1"><div class="flame"></div></div>
+              <div class="candle big" data-index="2"><div class="flame"></div></div>
+              <div class="candle" data-index="3"><div class="flame"></div></div>
+              <div class="candle" data-index="4"><div class="flame"></div></div>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-deco">🎀</div>
+          </div>
+          <div class="cake-base"></div>
+        </div>
+        <p class="blow-hint">Klik lilin untuk meniupnya! 🎉</p>
+      </div>
+    </section>
+
+    <!-- WISHES -->
+    <section class="wishes-section">
+      <div class="section-label reveal">— doa & harapan —</div>
+      <h3 class="wishes-title reveal">Semua Yang Terbaik<br><em>Untukmu</em></h3>
+
+      <div class="cards-grid">
+        <div class="wish-card reveal" style="--delay:0.1s">
+          <div class="card-icon">💖</div>
+          <h4>Kebahagiaan</h4>
+          <p>Semoga setiap hari dipenuhi dengan tawa, cinta, dan momen-momen indah yang tak terlupakan.</p>
+        </div>
+        <div class="wish-card reveal" style="--delay:0.2s">
+          <div class="card-icon">🌟</div>
+          <h4>Kesuksesan</h4>
+          <p>Semua impian dan cita-citamu terwujud, semua usahamu berbuah manis dan membanggakan.</p>
+        </div>
+        <div class="wish-card reveal" style="--delay:0.3s">
+          <div class="card-icon">🌺</div>
+          <h4>Kesehatan</h4>
+          <p>Tubuh selalu sehat, hati selalu damai, dan energi untuk menjalani setiap petualangan baru.</p>
+        </div>
+        <div class="wish-card reveal" style="--delay:0.4s">
+          <div class="card-icon">✨</div>
+          <h4>Berkah</h4>
+          <p>Semoga hidupmu selalu diberkahi, langkahmu dimudahkan, dan doamu selalu dikabulkan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-section">
+      <div class="quote-inner reveal">
+        <div class="quote-mark">"</div>
+        <blockquote>
+          Setiap hari yang kamu jalani adalah halaman baru<br>dari kisah indah yang kamu tulis sendiri.
+        </blockquote>
+        <div class="quote-author">— Untuk Diah Maretta Putri, di hari istimewanya 🎂</div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-emoji">🎉🎊🎂🎁🎈</div>
+      <p>Dengan sepenuh hati,</p>
+      <p class="footer-name">Selamat Ulang Tahun, Diah! 🌸</p>
+    </footer>
+
+  </main>
+
+  <!-- MODAL -->
+  <div id="wishModal" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" id="closeWish">✕</button>
+      <div class="modal-emoji">💌</div>
+      <h3 class="modal-title">Pesan Spesial</h3>
+      <p class="modal-msg">
+        Hai <strong>Diah Maretta Putri</strong>,<br><br>
+        Di hari yang sangat istimewa ini, semoga semua yang kamu impikan menjadi nyata.<br><br>
+        Kamu adalah orang yang luar biasa — terus bersinar, terus berkembang, dan terus menjadi dirimu yang terbaik.<br><br>
+        Selamat ulang tahun! 🌸✨
+      </p>
+      <div class="modal-hearts">
+        <span>💖</span><span>🌸</span><span>✨</span><span>🎂</span><span>🎉</span>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confetti-canvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
